@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class Home {
     @GetMapping("/")
     public String Home(){
-        return "<h1>Welcome to t"
+        return "<h1>Welcome to the Deployment class</h1>"+
+                "<p>This is a simpple Spring Boot Application.</p>";
     }
 }
